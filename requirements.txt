@@ -1,0 +1,7 @@
+streamlit
+deepface
+tensorflow==2.15.0
+tf-keras
+pandas
+numpy
+pillow
